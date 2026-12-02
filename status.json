@@ -1,5 +1,5 @@
 {
-  "disabled": true,
-  "minVersionCode": 138,
+  "disabled": false,
+  "minVersionCode": 137,
   "message": "ZAINTERESUJ SIĘ NOWĄ WERSJĄ..."
 }
